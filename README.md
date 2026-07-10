@@ -1,35 +1,20 @@
-<<<<<<< HEAD
-# 📊 Business Sales Performance Analytics
+# FUTURE_DS_01
 
-## 📌 Project Overview
+## Business Sales Performance Analytics
 
-This project analyzes retail sales data to identify business performance, sales trends, profitable product categories, regional performance, and top-selling products.
+### Objective
+Analyze business sales data to identify sales trends, top-performing products, profitable categories, and regional performance.
 
-The analysis was completed as part of the **Future Interns – Data Science & Analytics Internship (Task 1)**.
+### Dataset
+Sample Superstore Dataset (CSV)
 
----
-
-## 🎯 Project Objectives
-
-- Analyze sales performance
-- Identify profitable product categories
-- Compare regional sales
-- Find top-selling products
-- Generate business insights and recommendations
-
----
-
-## 🛠️ Tools Used
-
+### Tools Used
 - Python
 - Pandas
 - Matplotlib
 - Jupyter Notebook
-- VS Code
 
----
-
-## 📂 Project Structure
+### Project Structure
 
 ```
 FUTURE_DS_01
@@ -53,53 +38,14 @@ FUTURE_DS_01
 └── README.md
 ```
 
----
+## Project Insights
 
-## 📈 Key Performance Indicators
+- Technology generated the highest sales.
+- Technology also produced the highest profit.
+- The West region recorded the highest sales.
+- Sales increased significantly toward the end of the year.
+- Canon imageCLASS 2200 Advanced Copier was the highest-selling product.
 
-- Total Sales: **$2,297,200.86**
-- Total Profit: **$286,397.02**
-- Total Orders: **5009**
-- Total Customers: **793**
-- Average Sales: **$229.86**
-
----
-
-## 📊 Analysis Performed
-
-- Sales by Category
-- Profit by Category
-- Sales by Region
-- Monthly Sales Trend
-- Top 10 Products by Sales
-
----
-
-## 💡 Business Insights
-
-- Technology generated the highest sales and profit.
-- West region achieved the highest sales.
-- Furniture produced relatively low profit despite high sales.
-- Sales increased significantly during the last quarter.
-- A few products generated a large portion of total revenue.
-
----
-
-## ✅ Recommendations
-
-- Increase investment in Technology products.
-- Optimize Furniture pricing strategy.
-- Strengthen marketing in the West region.
-- Prepare inventory before peak sales seasons.
-- Promote high-performing products.
-
----
-
-## 👩‍💻 Author
+## Author
 
 **Malavika K K**
-
-Future Interns – Data Science & Analytics Internship
-=======
-# FUTURE_DS_01
->>>>>>> 719f658a43d588c62114aa939eb030c16dbb2e40
