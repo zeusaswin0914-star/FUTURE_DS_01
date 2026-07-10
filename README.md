@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📊 Business Sales Performance Analytics
 
 ## 📌 Project Overview
@@ -99,3 +100,6 @@ FUTURE_DS_01
 **Malavika K K**
 
 Future Interns – Data Science & Analytics Internship
+=======
+# FUTURE_DS_01
+>>>>>>> 719f658a43d588c62114aa939eb030c16dbb2e40
